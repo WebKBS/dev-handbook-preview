@@ -54,13 +54,14 @@ body {
   transition: transform 0.3s;
 }
 
-.card:hover {
+/* 호버 준비: 카드 목록에 마우스가 들어왔을 때 */
+.grid:hover .card {
   will-change: transform;
-  transform: translateY(-5px);
 }
 
-.card:not(:hover) {
-  will-change: auto;
+/* 카드에 호버하면 이동 (목록에서 나가면 will-change도 해제) */
+.card:hover {
+  transform: translateY(-5px);
 }
 
 /* Card styling */

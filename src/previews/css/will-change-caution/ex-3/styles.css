@@ -177,14 +177,15 @@ code {
   color: #0f172a;
 }
 
-.list-item.about-to-appear {
-  will-change: transform, opacity;
-}
-
 .list-item.visible {
   transform: translateY(0);
   opacity: 1;
   will-change: auto;
+}
+
+/* .visible보다 뒤에 두어야 애니메이션이 끝날 때까지 유지됨 */
+.list-item.about-to-appear {
+  will-change: transform, opacity;
 }
 
 .sentinel {

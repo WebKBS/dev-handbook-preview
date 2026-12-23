@@ -63,7 +63,7 @@
   border-right: 2px solid #667eea;
   white-space: nowrap;
   animation:
-    typing 3s steps(40) 1s forwards,
+    typing 3s steps(40) 1s both,
     blink 0.75s step-end infinite;
 }
 

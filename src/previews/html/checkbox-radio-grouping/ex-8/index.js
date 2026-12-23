@@ -1,19 +1,10 @@
-function toggleOtherInput(radio) {
-  const otherInput = document.getElementById("other-contact");
-  const allRadios = document.querySelectorAll('[name="contact"]');
+const otherInput = document.getElementById("other-contact");
 
-  allRadios.forEach((r) => {
-    r.addEventListener("change", () => {
-      if (r.value === "other" && r.checked) {
-        otherInput.disabled = false;
-        otherInput.style.display = "block";
-        otherInput.focus();
-      } else {
-        otherInput.disabled = true;
-        otherInput.style.display = "none";
-      }
-    });
+document.querySelectorAll('[name="contact"]').forEach((radio) => {
+  radio.addEventListener("change", () => {
+    const isOther = radio.value === "other";
+    otherInput.disabled = !isOther;
+    otherInput.style.display = isOther ? "block" : "none";
+    if (isOther) otherInput.focus();
   });
-}
-
-document.querySelectorAll('[name="contact"]').forEach(toggleOtherInput);
+});

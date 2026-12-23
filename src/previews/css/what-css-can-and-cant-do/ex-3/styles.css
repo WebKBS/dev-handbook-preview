@@ -24,7 +24,8 @@
   margin-top: 50px;
 }
 
-/* 스크롤 기반 애니메이션 */
+/* 나타나는 애니메이션 (페이지가 열릴 때 한 번 재생) */
+/* 스크롤에 맞춰 움직이려면 animation-timeline 속성이 필요 */
 @keyframes fadeInUp {
   from {
     opacity: 0;

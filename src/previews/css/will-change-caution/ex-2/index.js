@@ -10,9 +10,12 @@ const openModal = () => {
   modal.classList.remove("open");
   modal.classList.add("opening");
 
+  // 한 번만 쓰면 will-change와 같은 프레임에 적용됨
   requestAnimationFrame(() => {
-    modal.classList.add("open");
-    modal.focus({ preventScroll: true });
+    requestAnimationFrame(() => {
+      modal.classList.add("open");
+      modal.focus({ preventScroll: true });
+    });
   });
 };
 

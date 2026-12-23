@@ -1,7 +1,13 @@
 <form>
-  <input id="name" placeholder="이름" type="text" />
-  <span class="error">이름을 입력하세요</span>
+  <div class="field">
+    <input id="name" placeholder="이름" required type="text" />
+    <label for="name">이름</label>
+    <span class="error">이름을 입력하세요</span>
+  </div>
 
-  <input id="email" placeholder="이메일" type="email" />
-  <span class="error">이메일을 입력하세요</span>
+  <div class="field">
+    <input id="email" placeholder="이메일" required type="email" />
+    <label for="email">이메일</label>
+    <span class="error">이메일을 입력하세요</span>
+  </div>
 </form>

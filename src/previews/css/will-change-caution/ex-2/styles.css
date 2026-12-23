@@ -101,8 +101,9 @@ body {
 .modal.open {
   opacity: 1;
   transform: scale(1);
-  will-change: auto;
 }
+
+/* 애니메이션이 끝나면(transitionend) JavaScript로 opening 클래스 제거 */
 
 .modal::before {
   content: "";

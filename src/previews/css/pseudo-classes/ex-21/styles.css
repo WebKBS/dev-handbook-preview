@@ -28,8 +28,12 @@
 }
 
 /* 현재 페이지 */
-.nav-link:target,
 .nav-link.active {
   color: #3498db;
   font-weight: 600;
+}
+
+/* 링크로 이동한 섹션 강조 (:target은 링크가 아니라 id가 일치하는 요소에 적용됨) */
+section:target {
+  background-color: #fff3cd;
 }

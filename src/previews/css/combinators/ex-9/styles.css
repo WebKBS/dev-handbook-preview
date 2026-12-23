@@ -1,5 +1,6 @@
 .accordion input {
-  display: none;
+  position: absolute;
+  opacity: 0; /* display: none은 키보드로 조작할 수 없게 됨 */
 }
 
 .accordion label {
@@ -27,8 +28,15 @@
   color: white;
 }
 
-/* 체크박스 체크되면 이후 콘텐츠 표시 */
-.accordion input:checked ~ .content {
+/* 키보드로 이동할 때 포커스를 표시 */
+.accordion input:focus-visible + label {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+/* 체크박스 체크되면 바로 뒤 레이블 다음의 콘텐츠만 표시 */
+/* (~를 쓰면 뒤에 있는 다른 섹션까지 모두 열림) */
+.accordion input:checked + label + .content {
   max-height: 500px;
   padding: 1rem;
 }

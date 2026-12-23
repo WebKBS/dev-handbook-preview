@@ -40,6 +40,15 @@
     height: 24px;
   }
 
+  /* label 안에는 span만 쓸 수 있으므로 블록으로 표시 */
+  .radio-card-content,
+  .plan-name,
+  .plan-price,
+  .plan-features,
+  .plan-features span {
+    display: block;
+  }
+
   .radio-card-content {
     padding-right: 40px;
   }
@@ -77,6 +86,6 @@
     color: #666;
   }
 
-  .plan-features div {
+  .plan-features span {
     margin-bottom: 4px;
   }

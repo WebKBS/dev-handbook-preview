@@ -2,7 +2,7 @@
   width: 100px;
   height: 100px;
   border-radius: 50% 50% 50% 0;
-  transform: rotate(-45deg);
+  transform: rotate(135deg); /* 뾰족한 끝이 위로 가도록 */
 }
 
 .heart {
@@ -59,7 +59,7 @@
 
 .droplet {
   background: linear-gradient(135deg, #f472b6 0%, #a78bfa 100%);
-  box-shadow: 0 10px 20px rgba(236, 72, 153, 0.18);
+  box-shadow: 0 -10px 20px rgba(236, 72, 153, 0.18); /* 함께 회전해 화면에서는 아래로 짐 */
 }
 
 .heart::before,

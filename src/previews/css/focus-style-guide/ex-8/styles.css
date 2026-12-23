@@ -48,7 +48,7 @@
 }
 
 .parent:focus-visible {
-  outline: 3px solid rgba(102, 126, 234, 0.45);
+  outline: 3px solid rgba(102, 126, 234, 0.9);
   outline-offset: 3px;
 }
 
@@ -112,7 +112,7 @@
 }
 
 .nav-item > a:focus-visible {
-  outline: 3px solid rgba(102, 126, 234, 0.45);
+  outline: 3px solid rgba(102, 126, 234, 0.9);
   outline-offset: 3px;
 }
 

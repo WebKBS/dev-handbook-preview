@@ -19,8 +19,8 @@
     <div class="cell">Card 6</div>
   </div>
   <p class="hint">
-    화면을 줄이면 각 열은 <b>최소 250px</b>을 유지하려고 하고, 공간이 부족하면
-    줄 바꿈(행 추가)이 발생합니다.
+    화면을 줄여도 각 열은 <b>최소 250px</b>을 유지합니다. 열 개수가 3개로
+    고정이라 공간이 부족하면 줄이 바뀌지 않고 컨테이너 밖으로 넘칩니다.
   </p>
 </section>
 
@@ -29,7 +29,8 @@
   <h3>콘텐츠 기반 (auto ~ 200px)</h3>
   <div class="grid grid-auto">
     <div class="cell cell-content">
-      아주아주 긴 텍스트가 들어간 사이드 영역 (auto부터 시작, 최대 200px)
+      아주아주 긴 텍스트가 들어간 사이드 영역 (공간이 충분하면 200px, 부족하면
+      줄어듦)
     </div>
     <div class="cell">Main (1fr)</div>
   </div>

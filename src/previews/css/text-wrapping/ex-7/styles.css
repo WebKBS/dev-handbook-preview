@@ -56,6 +56,7 @@
 
 /* 타입별 톤만 살짝 다르게 */
 code.ws-box {
+  display: block; /* 인라인이면 width가 적용되지 않음 */
   background: rgba(231, 76, 60, 0.1);
 }
 

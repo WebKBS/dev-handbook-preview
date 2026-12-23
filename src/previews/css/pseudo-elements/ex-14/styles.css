@@ -20,6 +20,10 @@
 }
 
 /* 또는 가상 요소로 */
+.btn-new {
+  position: relative; /* 배지 위치의 기준 */
+}
+
 .btn-new::after {
   content: "NEW";
   position: absolute;

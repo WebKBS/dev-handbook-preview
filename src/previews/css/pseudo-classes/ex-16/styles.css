@@ -6,7 +6,7 @@
   width: 120px;
 }
 
-/* 범위 안 */
+/* 범위 안 (값이 비어 있을 때도 적용됨) */
 .num:in-range {
   border-color: #27ae60;
 }

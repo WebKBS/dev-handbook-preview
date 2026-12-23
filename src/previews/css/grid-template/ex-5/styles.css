@@ -10,6 +10,10 @@
   background: #fafafa;
 }
 
+.sidebar-layout > header {
+  grid-column: 1 / -1; /* 두 열을 모두 차지 */
+}
+
 .box {
   border-radius: 14px;
   border: 1px solid #ddd;
@@ -24,12 +28,6 @@
 /* 시각적으로 구분 (역할별로 은은한 톤) */
 .header {
   background: rgba(52, 152, 219, 0.14);
-}
-
-.header-ghost {
-  background: rgba(52, 152, 219, 0.08);
-  color: #555;
-  font-weight: 800;
 }
 
 .sidebar {

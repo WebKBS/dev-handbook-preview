@@ -11,7 +11,7 @@ textarea {
 
 input:focus-visible,
 textarea:focus-visible {
-  outline: none;
+  outline: 2px solid transparent; /* 고대비 모드에서 표시됨 */
   border-color: #667eea;
   box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
 }

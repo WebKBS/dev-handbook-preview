@@ -1,12 +1,10 @@
 const text = document.querySelector(".clamp-text");
 const button = document.querySelector(".toggle-button");
 
+let expanded = false;
+
 button.addEventListener("click", () => {
-  if (text.style.webkitLineClamp) {
-    text.style.webkitLineClamp = "unset";
-    button.textContent = "접기";
-  } else {
-    text.style.webkitLineClamp = "3";
-    button.textContent = "더 보기";
-  }
+  expanded = !expanded;
+  text.style.webkitLineClamp = expanded ? "unset" : "3";
+  button.textContent = expanded ? "접기" : "더 보기";
 });

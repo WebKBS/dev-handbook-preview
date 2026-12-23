@@ -40,8 +40,11 @@ const io = new IntersectionObserver(
 
       el.classList.add("about-to-appear");
 
+      // 한 번만 쓰면 will-change와 같은 프레임에 적용됨
       requestAnimationFrame(() => {
-        el.classList.add("visible");
+        requestAnimationFrame(() => {
+          el.classList.add("visible");
+        });
       });
 
       const onEnd = (e) => {
@@ -51,7 +54,7 @@ const io = new IntersectionObserver(
         el.classList.add("visible");
       };
 
-      el.addEventListener("transitionend", onEnd, { once: true });
+      el.addEventListener("transitionend", onEnd);
 
       io.unobserve(el);
     });

@@ -28,13 +28,13 @@
   }
 
   /* 일관된 readonly (disabled와 비슷하지만 포커스/복사 가능) */
-  .form-control:read-only {
+  .form-control[readonly] {
     background-color: #e9ecef;
     border-color: #ced4da;
   }
 
   /* readonly만 포커스 시 강조 */
-  .form-control:read-only:focus {
+  .form-control[readonly]:focus {
     border-color: #80bdff;
     box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
   }

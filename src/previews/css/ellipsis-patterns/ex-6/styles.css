@@ -32,3 +32,10 @@
   font-size: 13px;
   min-width: 0;
 }
+
+/* 마지막 항목은 말줄임 안 함 */
+.breadcrumb-item:last-child {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}

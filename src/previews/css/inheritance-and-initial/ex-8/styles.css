@@ -5,7 +5,7 @@
 }
 
 .child {
-  color: unset; /* inherit처럼 → 부모의 blue */
+  color: unset; /* inherit처럼 → 부모의 magenta */
   border: unset; /* initial처럼 → 초기값(테두리 없음) */
   padding: 12px;
 }

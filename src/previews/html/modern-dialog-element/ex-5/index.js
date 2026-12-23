@@ -12,6 +12,7 @@ function showConfirm(title, message) {
       { once: true },
     );
 
+    dialog.returnValue = ""; // Esc로 닫으면 이전 값("true")이 남을 수 있어 비움
     dialog.showModal();
   });
 }

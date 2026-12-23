@@ -6,6 +6,7 @@
 
   .sidebar {
     width: 250px; /* 고정 크기  */
+    flex-shrink: 0; /* 공간이 부족해도 줄어들지 않음 */
     padding: 14px;
     border-radius: 14px;
     border: 1px solid #ddd;
